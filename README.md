@@ -1,5 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117&height=180&section=header&text=Natty%20Or%20Not%20IA%20Lab&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-
+<p align="center">
+  <img src="0d448011-fdb6-4dfe-8fc9-3b0cea34017b.png" width="100%" />
+</p>
 <div align="center">
   
 ## 🧬 **Natural ou Falso Natty?**
